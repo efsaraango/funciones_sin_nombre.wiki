@@ -32,6 +32,12 @@ Las lambdas son funciones anónimas que permiten una sintaxis concisa para funci
 Son útiles en funciones de orden superior como _map, filter, reduce_.
 
 ### Ejemplo de una función con Nombre de una sin Nombre
+```scala
+// funcion con nombre
+def f(n: Int)= (1 to n).product
+// funcion sin nombre
+val f=(n: Int) => (1 to n).producto
+```
 
 1. Función con Nombre
 Una función con nombre se declara utilizando def y puede llamarse repetidamente por su nombre. 
