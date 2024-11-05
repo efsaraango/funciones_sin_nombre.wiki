@@ -36,7 +36,7 @@ Son útiles en funciones de orden superior como _map, filter, reduce_.
 // funcion con nombre
 def f(n: Int)= (1 to n).product
 // funcion sin nombre
-val f=(n: Int) => (1 to n).producto
+val f=(n: Int) => (1 to n).product
 ```
 
 1. Función con Nombre
